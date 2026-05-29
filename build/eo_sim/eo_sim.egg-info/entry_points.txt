@@ -1,0 +1,3 @@
+[console_scripts]
+control = eo_sim.control:main
+
